@@ -410,8 +410,8 @@ export const site: Record<'ko' | 'en', Locale> = {
           role: '빅프로젝트 「바른자세 지킴이」 프론트엔드 주도',
           body: 'Python·ML/DL·API·웹 서비스 840시간. 6인 팀 빅프로젝트에서 웹 서비스 경험이 없던 팀 상황에 자원해 프론트엔드 약 80%를 주도했고 Collaboration상을 받았습니다. 그러나 마지막 배포 단계에서 실패, "아무리 좋은 모델도 배포되지 않으면 의미가 없다"는 교훈이 인프라·CI/CD로 방향을 돌린 전환점이 됐습니다.',
           bullets: [
-            'MediaPipe Holistic 실시간 자세 감지 · Chart.js 통계 대시보드 · 스트레칭 가이드 · 챗봇 UI 구축',
-            '팀의 XGBoost 자세 분류기(바른자세 + 나쁜자세 4종)와 LangChain RAG 챗봇 통합',
+            'MediaPipe Holistic 실시간 자세 감지 · Chart.js 통계 대시보드 · 스트레칭 가이드 구축',
+            '팀의 XGBoost 자세 분류기(바른자세 + 나쁜자세 4종)와 LangChain RAG 챗봇을 화면에 연결',
           ],
           tags: ['Django', 'MediaPipe', 'Chart.js', 'XGBoost', 'LangChain'],
         },
@@ -774,8 +774,8 @@ export const site: Record<'ko' | 'en', Locale> = {
           role: 'Frontend lead on the big project "Posture Guard"',
           body: '840 hours of Python, ML/DL, APIs and web services. On a 6-person team with no web-service experience I volunteered for ~80% of the frontend, and we won the Collaboration award. Then we failed at the final deployment step, "no matter how good the model, it means nothing if it never ships" became the turning point that drove me into infrastructure and CI/CD.',
           bullets: [
-            'Built real-time posture monitoring with MediaPipe Holistic, a Chart.js statistics dashboard, stretching guides and the chatbot UI',
-            'Integrated the team’s XGBoost posture classifier (good posture + 4 bad postures) and a LangChain RAG chatbot',
+            'Built real-time posture monitoring with MediaPipe Holistic, a Chart.js statistics dashboard and stretching guides',
+            'Connected the team’s XGBoost posture classifier (good posture + 4 bad postures) and LangChain RAG chatbot to the interface',
           ],
           tags: ['Django', 'MediaPipe', 'Chart.js', 'XGBoost', 'LangChain'],
         },
@@ -1362,15 +1362,15 @@ export const caseStudies: Record<
         tagline: 'KT AIVLE 빅프로젝트 · 6인 팀 · 프론트엔드 ~80% 주도 · 2026년 브라우저 ONNX로 재점화',
         status: '2023.08 → 2024.01 팀 프로젝트 (Collaboration상) · 2026 사후 제작 브라우저 라이브 데모',
         overview:
-          '웹캠으로 자세를 실시간 분류해 나쁜 자세가 1분 넘게 이어지면 알려주는 헬스케어 웹 서비스입니다. 팀에서 프론트엔드를 약 80% 주도해 실시간 모니터링·통계 대시보드·스트레칭 가이드·챗봇 UI를 만들었고, 팀의 XGBoost 분류기와 LangChain RAG 챗봇을 통합했습니다. 그러나 완성된 결과물을 서버에 올리는 데 실패했습니다. 2026년, 그 실패를 갚기 위해 서버가 하던 일을 전부 브라우저로 옮긴 라이브 데모를 만들었고, 파이썬 원본과 오차 0.000005로 일치함을 검증했습니다.',
+          '웹캠으로 자세를 실시간 분류해 나쁜 자세가 1분 넘게 이어지면 알려주는 헬스케어 웹 서비스입니다. 팀에서 프론트엔드를 약 80% 주도해 실시간 모니터링·통계 대시보드·스트레칭 가이드를 만들었고, 팀의 XGBoost 분류기와 LangChain RAG 챗봇을 화면에 연결했습니다. 그러나 완성된 결과물을 서버에 올리는 데 실패했습니다. 2026년, 그 실패를 갚기 위해 서버가 하던 일을 전부 브라우저로 옮긴 라이브 데모를 만들었고, 파이썬 원본과 오차 0.000005로 일치함을 검증했습니다.',
         frame: {
           problem: '오래 앉아 일하면 거북목이 되는데 자기 자세를 실시간으로 알려주는 도구가 없었습니다. 팀 6명 중 웹 서비스를 만들어 본 사람이 없었고, 화면과 데이터를 어떻게 보여줄지 의견이 갈렸습니다.',
-          role: '프론트엔드 약 80%를 자원해 맡았습니다. 실시간 모니터링 화면, 통계 대시보드 지표 설계, 스트레칭 가이드, 챗봇 UI를 만들고 팀의 XGBoost 분류기와 RAG 챗봇을 통합했습니다. 2026년의 브라우저 라이브 데모는 AI 에이전트와 함께 사후 제작했습니다.',
+          role: '프론트엔드 약 80%를 자원해 맡았습니다. 실시간 모니터링 화면, 통계 대시보드 지표 설계, 스트레칭 가이드를 만들고 팀의 XGBoost 분류기와 RAG 챗봇을 화면에 연결했습니다. 2026년의 브라우저 라이브 데모는 AI 에이전트와 함께 사후 제작했습니다.',
           process: '의견 충돌은 사용자 기준을 문서로 정리해 풀었습니다. 모델은 픽셀 CNN 대신 관절 랜드마크 특징과 XGBoost를 택해 조명과 거리가 달라져도 흔들리지 않고 CPU에서 실시간으로 돌게 했습니다. 프로젝트 마지막 배포는 인프라 지식 부족으로 실패했고, 2026년에 서버를 다시 올리는 대신 판정을 전부 브라우저(WASM + ONNX)로 옮기는 안을 택했습니다.',
           result: 'Collaboration상을 받았고, 배포 실패는 인프라·CI/CD를 파고드는 전환점이 됐습니다. 2026년 라이브 데모는 파이썬 원본과 오차 0.000005로 일치하며 외부 요청 0건으로 동작합니다.',
         },
         attribution: [
-          { label: '내가 한 일 (2023–24)', body: '프론트엔드 약 80%, 실시간 모니터링 화면·통계 대시보드 지표 설계·스트레칭 가이드·챗봇 UI · 모델 선택 논의 참여 · 화면 구조와 데이터 흐름 문서화로 팀 합의 도출.' },
+          { label: '내가 한 일 (2023–24)', body: '프론트엔드 약 80%, 실시간 모니터링 화면·통계 대시보드 지표 설계·스트레칭 가이드 · 팀의 분류기와 챗봇을 화면에 연결 · 모델 선택 논의 참여 · 화면 구조와 데이터 흐름 문서화로 팀 합의 도출.' },
           { label: '팀이 한 일', body: 'XGBoost 자세 분류기(AI 2인) · Django 백엔드·인증(백엔드 2인) · 데이터 증강.' },
           { label: '내가 한 일 (2026)', body: '브라우저 라이브 데모, 특징 계산 JS 이식, XGBoost → ONNX, 패리티 검증, CSP·벤더 번들, AI 에이전트 협업으로 사후 제작.' },
         ],
@@ -1993,15 +1993,15 @@ export const caseStudies: Record<
         tagline: 'KT AIVLE big project · 6-person team · led ~80% of the frontend · reignited in 2026 with in-browser ONNX',
         status: '2023.08 → 2024.01 team project (Collaboration award) · 2026 follow-up browser live demo',
         overview:
-          'A healthcare web service that classifies your posture from a webcam in real time and alerts you when a bad posture lasts over a minute. I led about 80% of the frontend · real-time monitoring, statistics dashboard, stretching guide, chatbot UI · and integrated the team’s XGBoost classifier and LangChain RAG chatbot. Then we failed to deploy the finished product. In 2026 I paid that failure back by moving everything the server did into the browser, and verified the result matches the original Python within 0.000005.',
+          'A healthcare web service that classifies your posture from a webcam in real time and alerts you when a bad posture lasts over a minute. I led about 80% of the frontend · real-time monitoring, statistics dashboard, stretching guide · and connected the team’s XGBoost classifier and LangChain RAG chatbot to the interface. Then we failed to deploy the finished product. In 2026 I paid that failure back by moving everything the server did into the browser, and verified the result matches the original Python within 0.000005.',
         frame: {
           problem: 'Long desk hours produce forward-head posture, and nothing told you about your posture in real time. Nobody on our six-person team had built a web service, and we disagreed on how to present screens and data.',
-          role: 'I volunteered for about 80% of the frontend: the real-time monitoring screen, the dashboard metric design, the stretching guide and the chatbot UI, integrating the team’s XGBoost classifier and RAG chatbot. The 2026 in-browser live demo was built afterwards with AI-agent collaboration.',
+          role: 'I volunteered for about 80% of the frontend: the real-time monitoring screen, the dashboard metric design and the stretching guide, connecting the team’s XGBoost classifier and RAG chatbot to the interface. The 2026 in-browser live demo was built afterwards with AI-agent collaboration.',
           process: 'Disagreements were settled by writing user criteria into a document. For the model we chose joint-landmark features with XGBoost over a pixel CNN so it stayed robust to lighting and distance and ran in real time on CPU. The final deployment failed for lack of infrastructure knowledge; in 2026, instead of hosting a server again, I moved all inference into the browser (WASM + ONNX).',
           result: 'We won the Collaboration award, and the deployment failure became the turning point that pushed me into infrastructure and CI/CD. The 2026 live demo matches the Python original within 0.000005 and runs with zero external requests.',
         },
         attribution: [
-          { label: 'What I did (2023–24)', body: 'About 80% of the frontend, real-time monitoring screen, statistics-dashboard metric design, stretching guide, chatbot UI · took part in the model-selection discussion · documented screen structure and data flow to reach team consensus.' },
+          { label: 'What I did (2023–24)', body: 'About 80% of the frontend, real-time monitoring screen, statistics-dashboard metric design, stretching guide · connected the team’s classifier and chatbot to the interface · took part in the model-selection discussion · documented screen structure and data flow to reach team consensus.' },
           { label: 'What the team did', body: 'The XGBoost posture classifier (2 AI members) · Django backend and auth (2 backend members) · data augmentation.' },
           { label: 'What I did (2026)', body: 'The browser live demo, feature computation ported to JS, XGBoost → ONNX, parity verification, CSP and vendored bundles, built afterwards with AI-agent collaboration.' },
         ],
