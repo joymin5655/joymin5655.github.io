@@ -204,10 +204,9 @@ export const site: Record<'ko' | 'en', Locale> = {
         },
         {
           eyebrow: 'CAUSAL PANEL',
-          value: '119',
-          unit: '개국',
-          tone: 'ok',
-          label: '지상 관측으로 보정한 단일 출처 패널에서 정책 효과를 다시 추정 · 추정 가능 88개국',
+          value: '86',
+          unit: '/ 88개국',
+          label: '공개한 정책 효과 추정을 스스로 다시 계산한 나라 수입니다 · 다시 점검한 뒤 공개한 값 모두 정책의 효과로 읽지 않습니다',
           span: 4,
           evidence: { label: '케이스스터디', url: '/projects/airlens#causal' },
         },
@@ -235,7 +234,7 @@ export const site: Record<'ko' | 'en', Locale> = {
         name: 'AirLens',
         tag: '대기질 웹 서비스 · 키 없는 공개 API · AI 에이전트 협업 · 1인 책임·운영 · LIVE',
         blurb:
-          '학부 논문에서 정책 효과를 분석하며, 관측소·기상·위성 데이터가 흩어져 있고 대부분의 대기질 서비스가 추정값을 얼마나 믿을 수 있는지 보여 주지 않는다는 문제를 봤습니다. 문제 정의, 데이터 출처 선정, 평가 설계, 아키텍처, 릴리스 판단, 모니터링, 장애 대응을 혼자 맡고 모든 머지를 승인하며, 구현은 이 통제 안에서 AI 에이전트가 대부분 씁니다. PM2.5 추정마다 p10~p90 구간과 A~F 신뢰 등급이 붙고, 도시 예보와 정책 효과 추정, 인용을 붙여 답하는 도우미가 함께 있습니다. 계정과 결제는 없습니다. 케이스스터디에는 틀렸다가 고친 일을 기록했고, 첫 번째가 순환이었던 0.99 R²입니다.',
+          '학부 논문에서 정책 효과를 분석하며, 관측소·기상·위성 데이터가 흩어져 있고 대부분의 대기질 서비스가 추정값을 얼마나 믿을 수 있는지 보여 주지 않는다는 문제를 봤습니다. 문제 정의, 데이터 출처 선정, 평가 설계, 아키텍처, 릴리스 판단, 모니터링, 장애 대응을 혼자 맡고 모든 머지를 승인하며, 구현은 이 통제 안에서 AI 에이전트가 대부분 씁니다. PM2.5 추정마다 p10~p90 구간과 A~F 신뢰 등급이 붙고, 도시 예보도 보여 줍니다. 물어보면 공개 자료를 인용해 답하는 도우미도 있습니다. 계정과 결제는 없습니다. 케이스스터디에는 틀렸던 일과 그때 한 일을 기록했고, 첫 번째가 순환이었던 0.99 R²입니다.',
         links: [
           { label: 'airlens.cloud ↗', url: AIRLENS },
           { label: 'GitHub (web) ↗', url: AIRLENS_WEB_REPO },
@@ -267,9 +266,9 @@ export const site: Record<'ko' | 'en', Locale> = {
           },
           {
             eyebrow: 'CAUSAL INFERENCE',
-            title: 'SDID 정책 효과 추정',
-            value: '119개국',
-            desc: '지상 관측으로 보정한 단일 출처 패널 · 119개국 중 88개국 추정 가능',
+            title: '공개한 정책 효과 추정을 다시 점검',
+            value: '86 / 88',
+            desc: '88개국 중 86개국을 다시 계산하니 값은 같았지만, 견준 나라들이 해당 나라와 비슷하지 않아 정책의 효과로 읽지 않기로 함',
             href: '/projects/airlens#causal',
           },
           {
@@ -338,7 +337,7 @@ export const site: Record<'ko' | 'en', Locale> = {
       rows: [
         {
           method: 'SDID 합성 이중차분',
-          where: '지상 보정 단일 출처 패널에서 정책 효과 추정 · 119개국 재추정, 추정 가능 88개국',
+          where: '국가별 정책 효과를 추정한 뒤 공개한 88개국 중 86개국을 다시 점검 · 정책의 효과로 읽을 근거가 없음을 확인',
           evidence: { label: 'CASE', url: '/projects/airlens#causal' },
         },
         {
@@ -384,11 +383,11 @@ export const site: Record<'ko' | 'en', Locale> = {
           kindLabel: 'PRODUCT · OSS',
           title: 'AirLens 제품 개발 · Agent 하네스',
           role: '1인 책임 · AI 에이전트 협업',
-          body: '학부 캡스톤(대기질·공중보건 연구)을 키 없는 공개 API를 갖춘 대기질 웹 서비스 AirLens로 키웠습니다. 관측소 관측에 맞춘 nowcast 격자, 도시 예보, 정책 효과 추정, 공개 데이터를 인용하는 도우미를 공개 Hugging Face 데이터셋 위에서 Cloudflare로 서빙합니다. 문제 정의, 평가 설계, 릴리스 판단과 모든 머지 승인은 제가 맡고, 구현은 이 통제 안에서 AI 에이전트가 대부분 씁니다.',
+          body: '학부 캡스톤(대기질·공중보건 연구)을 키 없는 공개 API를 갖춘 대기질 웹 서비스 AirLens로 키웠습니다. 관측소 관측에 맞춘 nowcast 격자, 도시 예보, 그리고 공개 데이터를 인용하는 도우미를 공개 Hugging Face 데이터셋 위에서 Cloudflare로 서빙합니다. 문제 정의, 평가 설계, 릴리스 판단과 모든 머지 승인은 제가 맡고, 구현은 이 통제 안에서 AI 에이전트가 대부분 씁니다.',
           bullets: [
             'PM2.5 추정마다 p10 · p50 · p90 구간과 A~F 신뢰 등급 · 키 없는 읽기 전용 API와 MCP 서버',
             '순환이었던 R² 0.99(정답에서 계산한 특성)를 찾아 고침 · 관측소 581개 중 88개가 내보내던 오래된 값을 필터로 차단',
-            '지상 보정 패널에서 119개국 정책 효과 재추정(추정 가능 88개국)',
+            '공개한 88개국의 정책 효과 추정 중 86개국을 다시 점검 · 정책의 효과로 읽을 근거가 없음을 확인',
             '매일 쓰는 거버넌스 하네스 Agent · Claude Code · Codex · Antigravity 27 hooks · 위험 경로 커밋에 다른 회사 AI 검토 게이트 · 시크릿 가드 차단 27건 중 25건이 오탐임을 찾아 다시 만듦',
           ],
           tags: ['Cloudflare Workers', 'Hugging Face', 'GitHub Actions', 'React 19', 'Three.js', 'XGBoost · LightGBM', 'TimesFM'],
@@ -569,10 +568,9 @@ export const site: Record<'ko' | 'en', Locale> = {
         },
         {
           eyebrow: 'CAUSAL PANEL',
-          value: '119',
-          unit: 'countries re-estimated',
-          tone: 'ok',
-          label: 'policy effects re-estimated on a single-source panel calibrated to ground observations · 88 estimable',
+          value: '86',
+          unit: '/ 88 countries',
+          label: 'with published policy estimates I recomputed myself · after the re-check I read none of the published values as policy effects',
           span: 4,
           evidence: { label: 'Case study', url: '/en/projects/airlens#causal' },
         },
@@ -600,7 +598,7 @@ export const site: Record<'ko' | 'en', Locale> = {
         name: 'AirLens',
         tag: 'Air-quality web service · keyless public API · built with AI agents · one owner, operated solo · LIVE',
         blurb:
-          'Analysing policy effects for my thesis, I found station, weather and satellite data scattered, and most air-quality services silent on how far an estimate can be trusted. I own problem definition, data-source selection, evaluation design, architecture, release decisions, monitoring and incident response, and I approve every merge; AI agents write most of the implementation inside those controls. Every PM2.5 estimate carries a p10 to p90 interval and an A to F confidence grade, beside city forecasts, policy-effect estimates and an assistant that answers with citations. There are no accounts and no payments. The case study logs what turned out wrong and how I fixed it, starting with a 0.99 R² that was circular.',
+          'Analysing policy effects for my thesis, I found station, weather and satellite data scattered, and most air-quality services silent on how far an estimate can be trusted. I own problem definition, data-source selection, evaluation design, architecture, release decisions, monitoring and incident response, and I approve every merge; AI agents write most of the implementation inside those controls. Every PM2.5 estimate carries a p10 to p90 interval and an A to F confidence grade, beside city forecasts and an assistant that answers with citations. There are no accounts and no payments. The case study logs what turned out wrong and what I did about it, starting with a 0.99 R² that was circular.',
         links: [
           { label: 'airlens.cloud ↗', url: AIRLENS },
           { label: 'GitHub (web) ↗', url: AIRLENS_WEB_REPO },
@@ -632,9 +630,9 @@ export const site: Record<'ko' | 'en', Locale> = {
           },
           {
             eyebrow: 'CAUSAL INFERENCE',
-            title: 'SDID policy-impact estimates',
-            value: '119 countries',
-            desc: 'Single-source panel calibrated to ground observations; 88 of the 119 are estimable',
+            title: 'Re-checking my published policy estimates',
+            value: '86 / 88',
+            desc: 'Recomputing 86 of 88 countries gave the same values, but the comparison countries were not similar to the countries they stood in for, so I do not read the estimates as policy effects',
             href: '/en/projects/airlens#causal',
           },
           {
@@ -703,7 +701,7 @@ export const site: Record<'ko' | 'en', Locale> = {
       rows: [
         {
           method: 'Synthetic DiD (SDID)',
-          where: 'Policy-impact estimates from a single-source panel calibrated to ground observations · 119 countries re-estimated, 88 estimable',
+          where: 'Country-level policy estimates, then a re-check of 86 of the 88 countries with published values · no basis found to read them as policy effects',
           evidence: { label: 'CASE', url: '/en/projects/airlens#causal' },
         },
         {
@@ -749,11 +747,11 @@ export const site: Record<'ko' | 'en', Locale> = {
           kindLabel: 'PRODUCT · OSS',
           title: 'AirLens product development · Agent harness',
           role: 'One owner · AI-agent collaboration',
-          body: 'Grew an undergraduate capstone (air quality × public health) into AirLens, a live air-quality web service with a keyless public API: a nowcast grid conditioned on station observations, city forecasts, policy-effect estimates and an assistant that cites public data, running on Cloudflare over a public Hugging Face dataset. I own problem definition, evaluation design, release decisions and every merge approval; AI agents write most of the implementation inside those controls.',
+          body: 'Grew an undergraduate capstone (air quality × public health) into AirLens, a live air-quality web service with a keyless public API: a nowcast grid conditioned on station observations, city forecasts and an assistant that cites public data, running on Cloudflare over a public Hugging Face dataset. I own problem definition, evaluation design, release decisions and every merge approval; AI agents write most of the implementation inside those controls.',
           bullets: [
             'Every PM2.5 estimate carries a p10 · p50 · p90 interval and an A to F confidence grade · keyless read-only API and MCP server',
             'Found a circular 0.99 R² (a feature computed from the target) and fixed it · 88 of 581 stations were serving stale readings, now filtered',
-            'Policy effects re-estimated for 119 countries on a ground-calibrated panel (88 estimable)',
+            'Re-checked 86 of my 88 published country estimates of policy effects and found no basis to read them as policy effects',
             'Agent, the governance harness I run daily: 27 hooks across Claude Code, Codex and Antigravity · cross-vendor review gate for risk-area commits · 25 of 27 secret-guard denials found to be false positives and the guard rebuilt',
           ],
           tags: ['Cloudflare Workers', 'Hugging Face', 'GitHub Actions', 'React 19', 'Three.js', 'XGBoost · LightGBM', 'TimesFM'],
@@ -934,11 +932,11 @@ export const caseStudies: Record<
         tagline: '대기질 웹 서비스 · 키 없는 공개 API · AI 에이전트 협업 · 1인 책임·운영 · 라이브',
         status: 'LIVE · airlens.cloud · 2026.03 ~ 현재 (캡스톤 2023 ~ 24 → 제품 2026)',
         overview:
-          'AirLens는 airlens.cloud에서 운영하는 무료 대기질 웹 서비스입니다. 관측소 관측값에 맞춰 추정한 PM2.5 nowcast 격자, 1 · 6 · 24시간 도시 예보, 정책 효과 추정, 공개 데이터에서 인용을 붙여 답하는 도우미를 보여 주고, 키 없이 쓰는 읽기 전용 공개 API와 MCP 서버도 함께 제공합니다. 계정과 결제는 없습니다. 문제 정의, 평가 설계, 릴리스 판단과 모든 머지 승인은 제가 맡고, 구현은 이 통제 안에서 AI 에이전트가 대부분 쓰는 방식으로 혼자 책임지고 운영합니다. 아래는 실제로 틀렸다가 고친 네 가지 사례와 지금의 구조입니다.',
+          'AirLens는 airlens.cloud에서 운영하는 무료 대기질 웹 서비스입니다. 관측소 관측값에 맞춰 추정한 PM2.5 nowcast 격자, 1 · 6 · 24시간 도시 예보, 그리고 공개 데이터에서 인용을 붙여 답하는 도우미를 보여 주고, 키 없이 쓰는 읽기 전용 공개 API와 MCP 서버도 함께 제공합니다. 계정과 결제는 없습니다. 문제 정의, 평가 설계, 릴리스 판단과 모든 머지 승인은 제가 맡고, 구현은 이 통제 안에서 AI 에이전트가 대부분 쓰는 방식으로 혼자 책임지고 운영합니다. 아래는 실제로 틀렸던 네 가지 사례와 그때 한 일, 그리고 지금의 구조입니다.',
         frame: {
           problem: '학부 논문에서 대기질 정책 효과를 분석하며, 관측소·기상·위성 데이터가 흩어져 있고 대부분의 대기질 서비스가 추정값을 얼마나 믿을 수 있는지 보여 주지 않는다는 문제를 봤습니다.',
           role: '문제 정의, 데이터 출처 선정, 평가 설계, 아키텍처, 릴리스 판단, 모니터링, 장애 대응을 혼자 맡았습니다. 모든 머지는 제가 승인했고, 구현은 이 통제 안에서 AI 에이전트가 대부분 썼습니다.',
-          process: '관측소 관측값에 맞춰 PM2.5 nowcast 격자를 추정합니다(XGBoost · LightGBM 분위수 블렌드, 중앙값에 GTWR, Mondrian CQR로 구간 재보정). 추정마다 p10 · p50 · p90과 A~F 신뢰 등급을 붙이고, 도시 예보(TimesFM)에는 conformal 구간을 붙입니다. 정책 효과는 출처가 섞인 패널을 단일 출처로 다시 만들고 지상 관측으로 보정해 SDID로 추정했습니다.',
+          process: '관측소 관측값에 맞춰 PM2.5 nowcast 격자를 추정합니다(XGBoost · LightGBM 분위수 블렌드, 중앙값에 GTWR, Mondrian CQR로 구간 재보정). 추정마다 p10 · p50 · p90과 A~F 신뢰 등급을 붙이고, 도시 예보(TimesFM)에는 conformal 구간을 붙입니다. 정책 효과는 출처가 섞인 패널을 단일 출처로 다시 만들고 지상 관측으로 보정해 SDID로 추정했는데, 다시 점검한 뒤로는(2026-12-24) 정책의 효과로 읽지 않습니다.',
           result: '화면, API, 도우미는 Cloudflare에서 돌고, 데이터는 공개 Hugging Face 데이터셋을 거치며, 수집·추론 잡은 GitHub Actions에서 돕니다. 이 과정에서 0.99 R²가 순환이었음을 찾아 고쳤고(2026-07-11), 관측소 581개 중 88개가 일주일 이상 된 값을 현재값으로 내보내던 것을 기록 나이 필터로 막았으며(2026-09-04), 80% 예측구간이 전체 관측의 93%를 담지만 150 µg/m³ 이상에서는 14%만 담는다는 것을 교차검증으로 확인했습니다(2026-08-02).',
           whyAI: '미리 만든 차트로는 "이번 주 서울은 왜 나빴나" 같은 자연어 질문에 답할 수 없어 도우미를 넣었습니다. 도우미는 공개 데이터를 검색해 인용을 붙여 답하고, 가드레일과 호출자별 한도 안에서 움직입니다. 추정과 예보 숫자는 통계·ML 모델이 냅니다.',
         },
@@ -957,7 +955,7 @@ export const caseStudies: Record<
           },
         ],
         metrics: [
-          { value: '119', label: '정책 효과를 재추정한 국가 (추정 가능 88)' },
+          { value: '86 / 88', label: '다시 계산한 나라 수 · 공개한 추정 모두 정책의 효과로 읽지 않음' },
           { value: '88 / 581', label: '오래된 값을 내보내던 관측소' },
           { value: '93% → 14%', label: '80% 구간 포함률 · 전체 → 150 µg/m³ 이상' },
           { value: '1 · 6 · 24 h', label: 'TimesFM 도시 예보 (conformal 구간)' },
@@ -969,11 +967,12 @@ export const caseStudies: Record<
           { date: '2026-07-11', label: '레지스트리 R² 0.99가 순환이었음을 발견하고 병합 수정' },
           { date: '2026-08-02', label: '관측소 제외 교차검증으로 구간 포함률 점검 · 구간별로 쪼개 파일에 기록' },
           { date: '2026-08-10', label: '배포 모델의 구간을 재학습 없이 재보정 · 남은 부족분은 계속 보고' },
-          { date: '2026-08-26', label: '이 시점까지 경도 버그 수정 · 지상 보정 패널에서 119개국 재추정(추정 가능 88개국)' },
+          { date: '2026-08-26', label: '이 시점까지 경도 버그 수정 · 지상 보정 패널에서 다시 추정해 88개국의 값 공개' },
           { date: '2026-09-04', label: '581개 관측소 중 88개의 오래된 값 발견 · 기록 나이 필터' },
           { date: '2026-09-05', label: '관계형 데이터베이스 은퇴 (코드는 2026-10-15 삭제)' },
           { date: '2026-10-10', label: 'airlens-data 저장소 공개' },
           { date: '2026-10-19', label: '자체 운영 러너 제거 · 수집·추론은 GitHub Actions 호스티드 러너로' },
+          { date: '2026-12-24', label: '공개한 정책 효과 추정 86개국을 다시 점검 · 정책의 효과로 읽을 근거가 없음을 확인' },
         ],
         sections: [
           {
@@ -1011,14 +1010,14 @@ export const caseStudies: Record<
           },
           {
             id: 'causal',
-            title: '정책 효과 추정의 데이터 함정 (SDID 인과 패널)',
+            title: '정책 효과라고 부를 수 없었던 추정 (SDID 인과 패널)',
             hard:
               '국가별 대기질 정책의 효과를 합성 이중차분(SDID)으로 추정하는 패널에서, 한 나라의 시계열 중간에 출처가 바뀌며 생긴 인공적인 점프를 정책 효과로 읽을 위험이 있었습니다. 점검해 보니 출처가 섞여 있었고, 한 출처에는 경도 버그(서반구 시계열)까지 있었습니다.',
             solution:
-              '출처를 단일 소스로 통일해 패널을 다시 만들었고(2026-06), 한 출처의 경도 버그를 찾아 고친 뒤, 지상 관측으로 보정한 패널에서 정책 효과를 119개국에 대해 다시 추정했습니다(2026-08-26까지, 추정 가능 88개국). 결과는 배치로 계산해 둔 값이고, 갱신 워크플로는 지금 꺼 둔 상태입니다.',
+              '출처를 단일 소스로 통일해 패널을 다시 만들었고(2026-06), 한 출처의 경도 버그를 찾아 고친 뒤, 지상 관측으로 보정한 패널에서 다시 추정해 88개국의 값을 공개했습니다(2026-08-26까지). 그런데 섞인 출처와 경도 버그를 고친 것으로 끝이 아니었습니다. 바탕 자료가 다른 두 곳을 뺀 86개국을 같은 자료와 같은 코드로 다시 계산하니(2026-12-24) 값은 같았습니다. 하지만 견준 나라들이 해당 나라와 비슷하지 않았고, 뚜렷해 보이던 32개국 가운데 유럽 21개국은 이웃 나라도 대부분 함께 내려갔습니다. 출발점으로 잡은 정책도 절반쯤은 찾을 수 없거나, 연도나 범위가 맞지 않거나, 공기 정책이 아니었고, 바탕 자료가 최근 몇 해의 변화를 놓치는 나라도 있었습니다. 그래서 정책의 효과로 읽지 않습니다. 추정 방법은 아직 고치지 않았고, 갱신 워크플로는 꺼 두었습니다. 공개한 값은 2026-12-25 기준으로 서비스 화면에 남아 있는데, 만들고 있는 새 화면에는 싣지 않습니다.',
             tech: ['합성 이중차분(SDID)', '단일 출처 패널', '지상 보정'],
             lesson:
-              '모델이 그럴듯한 답을 내도 그것이 신호인지 데이터 아티팩트인지 먼저 의심해야 합니다. 119개국을 다시 추정했을 때 추정 가능한 나라는 88개국이었고, 나머지는 정책 효과로 읽지 않습니다.',
+              '모델이 그럴듯한 답을 내도 그것이 신호인지 데이터 아티팩트인지 먼저 의심해야 합니다. 같은 자료와 같은 코드로 다시 계산해 같은 값이 나왔는데, 그건 계산이 재현된다는 뜻일 뿐 정책의 효과라는 근거는 아니었습니다. 견주는 나라가 정말 비슷한지, 이웃 나라에 같은 계산을 해도 같은 차이가 나오는지까지 확인해야 합니다.',
           },
         ],
         modernTech: [
@@ -1040,7 +1039,7 @@ export const caseStudies: Record<
           {
             choice: 'SDID 패널을 단일 출처로 재구축하고 지상 관측으로 보정',
             over: '여러 소스를 섞어 표본을 늘리기',
-            why: '출처가 섞이면 출처별 편향이 차분에서 상쇄되지 않고 정책 효과처럼 읽힙니다. 단일 출처 패널로 다시 만든 뒤 한 출처의 경도 버그까지 고쳤고, 지상 보정 패널에서 119개국을 다시 추정했습니다(추정 가능 88개국).',
+            why: '출처가 섞이면 출처별 편향이 차분에서 상쇄되지 않고 정책 효과처럼 읽힙니다. 단일 출처 패널로 다시 만든 뒤 한 출처의 경도 버그까지 고쳤는데, 그것만으로 정책의 효과라고 할 수는 없었습니다. 88개국 중 86개국을 다시 점검한 뒤로는(2026-12-24) 그렇게 읽지 않습니다.',
           },
           {
             choice: '계정과 결제 없는 무료 웹 + 키 없는 읽기 전용 API',
@@ -1055,7 +1054,7 @@ export const caseStudies: Record<
         ],
         meta: {
           title: 'AirLens 케이스스터디 · 조용민',
-          description: 'AirLens에서 찾은 순환 R² 0.99, 집계가 가린 구간 포함률(93% → 14%), 오래된 값을 내보내던 관측소 88곳, 정책 효과 재추정, 그리고 지금의 구조.',
+          description: 'AirLens에서 찾은 순환 R² 0.99, 집계가 가린 구간 포함률(93% → 14%), 오래된 값을 내보내던 관측소 88곳, 정책의 효과로 읽지 않기로 한 추정, 그리고 지금의 구조.',
         },
         links: [
           { label: 'airlens.cloud', url: AIRLENS },
@@ -1564,11 +1563,11 @@ export const caseStudies: Record<
         tagline: 'Air-quality web service · Keyless public API · Built with AI agents · One owner · Live',
         status: 'LIVE · airlens.cloud · 2026.03 ~ present (capstone 2023 ~ 24 → product 2026)',
         overview:
-          'AirLens is a free air-quality web service at airlens.cloud. It shows a PM2.5 nowcast grid estimated from station observations, city forecasts at 1, 6 and 24 hours, policy-effect estimates, and an assistant that answers with citations from public data, and it also offers a keyless, read-only public API and an MCP server. There are no accounts and no payments. I own problem definition, evaluation design, release decisions and every merge approval, and I operate it alone, with AI agents writing most of the implementation inside those controls. Below are four cases where it was wrong and I fixed it, and the architecture as it stands now.',
+          'AirLens is a free air-quality web service at airlens.cloud. It shows a PM2.5 nowcast grid estimated from station observations, city forecasts at 1, 6 and 24 hours, and an assistant that answers with citations from public data, and it also offers a keyless, read-only public API and an MCP server. There are no accounts and no payments. I own problem definition, evaluation design, release decisions and every merge approval, and I operate it alone, with AI agents writing most of the implementation inside those controls. Below are four cases where it was wrong and what I did about each, and the architecture as it stands now.',
         frame: {
           problem: 'While analysing air-quality policy effects for my thesis I saw that station, weather and satellite data were scattered, and that most air-quality services do not show how far an estimate can be trusted.',
           role: 'I owned problem definition, data-source selection, evaluation design, architecture, release decisions, monitoring and incident response alone. I approved every merge, and AI agents wrote most of the implementation inside those controls.',
-          process: 'The PM2.5 nowcast grid is estimated from station observations (an XGBoost and LightGBM quantile blend, GTWR on the median, intervals recalibrated with Mondrian CQR). Every estimate carries p10, p50 and p90 and an A to F confidence grade, and the TimesFM city forecasts carry conformal bands. For policy effects I rebuilt a mixed-source panel from a single source, calibrated it to ground observations and re-estimated with SDID.',
+          process: 'The PM2.5 nowcast grid is estimated from station observations (an XGBoost and LightGBM quantile blend, GTWR on the median, intervals recalibrated with Mondrian CQR). Every estimate carries p10, p50 and p90 and an A to F confidence grade, and the TimesFM city forecasts carry conformal bands. For policy effects I rebuilt a mixed-source panel from a single source, calibrated it to ground observations and re-estimated with SDID. Since a re-check (2026-12-24) I no longer read those estimates as policy effects.',
           result: 'The site, API and assistant run on Cloudflare over a public Hugging Face dataset, and collection and inference jobs run on GitHub Actions. Along the way I found that a 0.99 R² was circular and fixed it (2026-07-11), stopped 88 of 581 stations from serving readings a week or more old as current with a record-age filter (2026-09-04), and confirmed with cross-validation that 80% prediction intervals covered 93% of observations overall but only 14% at 150 µg/m³ or more (2026-08-02).',
           whyAI: 'Pre-built charts cannot answer a question like "why was Seoul bad this week", so I added an assistant. It searches public data, answers with citations, and works inside guardrails and per-caller limits. The estimate and forecast numbers come from statistical and ML models.',
         },
@@ -1587,7 +1586,7 @@ export const caseStudies: Record<
           },
         ],
         metrics: [
-          { value: '119', label: 'countries re-estimated, 88 estimable' },
+          { value: '86 / 88', label: 'countries recomputed · none of the published estimates read as a policy effect' },
           { value: '88 / 581', label: 'stations served stale readings' },
           { value: '93% → 14%', label: '80% interval coverage · overall → 150 µg/m³ or more' },
           { value: '1 · 6 · 24 h', label: 'TimesFM city forecasts' },
@@ -1599,11 +1598,12 @@ export const caseStudies: Record<
           { date: '2026-07-11', label: 'Found the registry R² of 0.99 was circular · merge fixed' },
           { date: '2026-08-02', label: 'Interval coverage audited with leave-station-out cross-validation · split by band and committed' },
           { date: '2026-08-10', label: 'Deployed intervals recalibrated without retraining · remaining shortfall still reported' },
-          { date: '2026-08-26', label: 'By this date: longitude bug fixed · 119 countries re-estimated on a ground-calibrated panel (88 estimable)' },
+          { date: '2026-08-26', label: 'By this date: longitude bug fixed · re-estimated on a ground-calibrated panel, values published for 88 countries' },
           { date: '2026-09-04', label: '88 of 581 stations found serving stale readings · record-age filter' },
           { date: '2026-09-05', label: 'Relational database retired (code deleted 2026-10-15)' },
           { date: '2026-10-10', label: 'airlens-data repository made public' },
           { date: '2026-10-19', label: 'Own-operated runners removed · collection and inference on GitHub Actions hosted runners' },
+          { date: '2026-12-24', label: 'Published policy estimates for 86 countries re-checked · no basis found to read them as policy effects' },
         ],
         sections: [
           {
@@ -1641,14 +1641,14 @@ export const caseStudies: Record<
           },
           {
             id: 'causal',
-            title: 'A data trap in policy-effect estimation (SDID causal panel)',
+            title: 'Estimates I could not call policy effects (SDID causal panel)',
             hard:
               'In the panel used to estimate national air-quality policy effects with synthetic difference-in-differences (SDID), a country’s series changing source midway can produce an artificial jump that gets read as a policy effect. On inspection the panel mixed sources, and one source also had a longitude bug (a western-hemisphere series).',
             solution:
-              'I rebuilt the panel from a single source (2026-06), found and fixed the longitude bug in one source, and re-estimated policy effects for 119 countries on a panel calibrated to ground observations (through 2026-08-26; 88 estimable). The results are batch-computed, and the refresh workflows are currently switched off.',
+              'I rebuilt the panel from a single source (2026-06), found and fixed the longitude bug in one source, re-estimated on a panel calibrated to ground observations, and published values for 88 countries (by 2026-08-26). Fixing the mixed sources and the longitude bug was not the end of it. On 2026-12-24 I recomputed 86 of them with the same data and code, leaving out two whose values came from a different dataset, and got the same values. But the comparison countries were not similar to the countries they stood in for. And of the 32 countries whose results had looked clear, 21 were in Europe, where most of their neighbours fell as well. About half of the policies used as starting points could not be found, had the wrong year or scope, or were not air policies, and for some countries the underlying data misses recent changes. So I do not read the estimates as policy effects. The estimation method has not been fixed yet, and the refresh workflows are switched off. The published values were still on the live site on 2026-12-25, and the new pages I am building leave them out.',
             tech: ['Synthetic difference-in-differences (SDID)', 'Single-source panel', 'Ground calibration'],
             lesson:
-              'Even when a model gives a plausible answer, first ask whether it is signal or a data artefact. Re-estimating 119 countries left 88 estimable, and I do not read the rest as policy effects.',
+              'Even when a model gives a plausible answer, first ask whether it is signal or a data artefact. Getting the same values from the same data and code only showed that the calculation reproduces, not that it measures a policy effect. You also have to check whether the comparison countries are really similar, and whether the same calculation on neighbouring countries shows the same gap.',
           },
         ],
         modernTech: [
@@ -1670,7 +1670,7 @@ export const caseStudies: Record<
           {
             choice: 'Rebuild the SDID panel from a single source and calibrate it to ground observations',
             over: 'Mixing sources to enlarge the sample',
-            why: 'When sources are mixed, per-source bias does not cancel in the difference and reads as a policy effect. After rebuilding from a single source I also fixed a longitude bug in one source, and re-estimated 119 countries on a ground-calibrated panel (88 estimable).',
+            why: 'When sources are mixed, per-source bias does not cancel in the difference and reads as a policy effect. After rebuilding from a single source I also fixed a longitude bug in one source, but that alone did not make the numbers policy effects. Since re-checking 86 of the 88 countries (2026-12-24) I no longer read them that way.',
           },
           {
             choice: 'A free web app with no accounts or payments, plus a keyless read-only API',
@@ -1685,7 +1685,7 @@ export const caseStudies: Record<
         ],
         meta: {
           title: 'AirLens case study · Yongmin Cho',
-          description: 'A circular 0.99 R² in AirLens, the coverage an aggregate hid (93% to 14%), 88 stations serving stale readings, policy effects re-estimated, and the architecture today.',
+          description: 'A circular 0.99 R² in AirLens, the coverage an aggregate hid (93% to 14%), 88 stations serving stale readings, estimates I no longer read as policy effects, and the architecture today.',
         },
         links: [
           { label: 'airlens.cloud', url: AIRLENS },
@@ -2214,7 +2214,7 @@ export const research: Record<'ko' | 'en', Research> = {
     },
     eyebrow: 'RESEARCH',
     title: '측정하지 않은 것은 주장하지 않는다',
-    lead: '산업경영공학과 헬스케어 데이터사이언스(융합전공)에서 출발해, 졸업논문의 대기질 정책 분석을 라이브 서비스 AirLens의 정책 효과 추정으로 이어 갔고, 같은 태도로 반려견 전장유전체 파이프라인을 만들었습니다. 이 페이지는 같은 증거를 연구자의 질문으로 다시 정리한 것입니다. 무엇을 물었고, 어떻게 쟀고, 무엇이 틀렸는지.',
+    lead: '산업경영공학과 헬스케어 데이터사이언스(융합전공)에서 출발해, 졸업논문의 대기질 정책 분석을 라이브 서비스 AirLens의 국가별 추정과 그 재점검으로 이어 갔고, 같은 태도로 반려견 전장유전체 파이프라인을 만들었습니다. 이 페이지는 같은 증거를 연구자의 질문으로 다시 정리한 것입니다. 무엇을 물었고, 어떻게 쟀고, 무엇이 틀렸는지.',
     background: [
       { label: '학부', body: '강릉원주대학교, 산업경영공학(주전공) · 헬스케어 데이터사이언스(융합전공). 졸업논문은 미세먼지 저감 정책의 한·중 비교 효과 분석.' },
       { label: '실무 훈련', body: 'KT AIVLE School AI 개발자 트랙 840h · 반려동물 바이오 기업과 함께한 산업 연계 프로젝트(반려견 전장유전체 분석, 실무는 혼자 수행하고 스크립트 대부분은 AI 에이전트가 작성).' },
@@ -2227,7 +2227,7 @@ export const research: Record<'ko' | 'en', Research> = {
         rank: '01',
         title: '환경·보건 데이터의 인과추론 · 정책은 효과가 있었나',
         question: '관측 데이터만으로 대기질 정책의 효과를 얼마나 정직하게 추정할 수 있는가? 어디까지가 신호이고 어디부터가 데이터 아티팩트인가?',
-        done: '졸업논문에서 한·중 정책 전후 농도를 공공 관측 데이터로 비교(시각화 + t-test·회귀)한 뒤, AirLens에서 합성 이중차분(SDID)으로 국가 단위 정책 효과를 추정했습니다. 출처가 섞인 패널을 단일 출처로 다시 만들었고, 한 출처에서 경도 버그(서반구 시계열)를 찾아 고친 뒤, 지상 관측으로 보정한 패널에서 119개국의 정책 효과를 다시 추정했습니다(추정 가능 88개국). 결과는 배치로 계산한 값입니다.',
+        done: '졸업논문에서 한·중 정책 전후 농도를 공공 관측 데이터로 비교(시각화 + t-test·회귀)한 뒤, AirLens에서 합성 이중차분(SDID)으로 국가 단위 정책 효과를 추정했습니다. 출처가 섞인 패널을 단일 출처로 다시 만들었고, 한 출처에서 경도 버그(서반구 시계열)를 찾아 고친 뒤, 지상 관측으로 보정한 패널에서 다시 추정해 88개국의 값을 공개했습니다. 그런데 86개국을 같은 자료와 같은 코드로 다시 계산해 보니(2026-12-24) 값은 같았지만 견준 나라들이 해당 나라와 비슷하지 않았고, 뚜렷해 보이던 32개국 가운데 유럽 21개국은 이웃 나라도 대부분 함께 내려갔습니다. 그래서 정책의 효과로 읽지 않습니다.',
         next: '시공간 교락(confounding)과 오염 전이(spillover)를 다루는 인과 방법, 위성 프록시(AOD)의 측정 오차가 추정치에 미치는 영향, 그리고 정책 효과의 이질성(heterogeneity)을 지역·계절별로 분해하는 방법을 체계적으로 배우고 싶습니다.',
         evidence: [
           { label: '인과추론 케이스', url: '/projects/airlens#causal' },
@@ -2270,7 +2270,7 @@ export const research: Record<'ko' | 'en', Research> = {
     methodsHeading: '방법론, 어디서 무엇을 쟀나',
     methodsLead: '노트북 데모가 아니라 운영 중인 시스템과 산업연계 프로젝트 안에서 쓴 방법입니다. 각 행은 케이스스터디나 공개 산출물로 이어집니다.',
     methods: [
-      { method: '합성 이중차분 (SDID)', where: 'AirLens · 국가 정책 효과', detail: '출처 혼합 제거(단일 출처 패널) · 경도 버그 수정 · 지상 보정 패널에서 119개국 재추정(추정 가능 88개국)', evidence: { label: 'CASE', url: '/projects/airlens#causal' } },
+      { method: '합성 이중차분 (SDID)', where: 'AirLens · 국가별 정책 추정', detail: '출처 혼합 제거(단일 출처 패널) · 경도 버그 수정 · 공개한 88개국 중 86개국을 다시 점검해 정책의 효과로 읽을 근거가 없음을 확인', evidence: { label: 'CASE', url: '/projects/airlens#causal' } },
       { method: 'Leave-station-out 공간 교차검증', where: 'AirLens · PM2.5 예측구간', detail: '484개 관측소 · 80% 구간 포함률 전체 93% → 150 µg/m³ 이상 14%', evidence: { label: 'CASE', url: '/projects/airlens#coverage' } },
       { method: '분위수 앙상블 + 지리가중 회귀', where: 'AirLens · PM2.5 nowcast', detail: 'XGBoost · LightGBM 분위수 블렌드 · 중앙값에 GTWR · Mondrian CQR로 구간 재보정(재학습 없음)', evidence: { label: 'CASE', url: '/projects/airlens' } },
       { method: '시계열 파운데이션 모델 + conformal 구간', where: 'AirLens · 도시 예보', detail: 'TimesFM 1 · 6 · 24시간 예보 · conformal 구간', evidence: { label: 'CASE', url: '/projects/airlens' } },
@@ -2313,7 +2313,7 @@ export const research: Record<'ko' | 'en', Research> = {
     },
     eyebrow: 'RESEARCH',
     title: 'What I don’t measure, I don’t claim',
-    lead: 'Starting from Industrial Engineering and an interdisciplinary major in Healthcare Data Science, I carried an undergraduate thesis on air-quality policy into the policy-effect estimates of AirLens, a live service, and brought the same discipline to a dog whole-genome pipeline. This page reorganises the same evidence as a researcher’s questions: what I asked, how I measured, and what turned out wrong.',
+    lead: 'Starting from Industrial Engineering and an interdisciplinary major in Healthcare Data Science, I carried an undergraduate thesis on air-quality policy into country-level estimates in AirLens, a live service, then into a re-check of those estimates, and brought the same discipline to a dog whole-genome pipeline. This page reorganises the same evidence as a researcher’s questions: what I asked, how I measured, and what turned out wrong.',
     background: [
       { label: 'Undergraduate', body: 'Gangneung-Wonju National University, Industrial Engineering (major) · Healthcare Data Science (interdisciplinary major). Thesis: a Korea–China comparative analysis of fine-dust reduction policies.' },
       { label: 'Applied training', body: 'KT AIVLE School AI Developer Track, 840h · Industry project with a pet-bio company (a canine whole-genome pipeline; hands-on work done alone, most scripts written by AI agents).' },
@@ -2326,7 +2326,7 @@ export const research: Record<'ko' | 'en', Research> = {
         rank: '01',
         title: 'Causal inference on environmental and health data · did the policy work?',
         question: 'How honestly can observational data estimate the effect of an air-quality policy? Where does signal end and data artefact begin?',
-        done: 'My thesis compared pre/post-policy concentrations in Korea and China from public monitoring data (visualisation plus t-tests and regression). In AirLens I estimate country-level policy effects with synthetic difference-in-differences (SDID). I rebuilt the panel from a single source after finding mixed sources, found and fixed a longitude bug in one source (a western-hemisphere series), then re-estimated policy effects for 119 countries on a ground-calibrated panel (88 estimable). The results are batch-computed.',
+        done: 'My thesis compared pre/post-policy concentrations in Korea and China from public monitoring data (visualisation plus t-tests and regression). In AirLens I estimated country-level policy effects with synthetic difference-in-differences (SDID). I rebuilt the panel from a single source after finding mixed sources, found and fixed a longitude bug in one source (a western-hemisphere series), then re-estimated on a ground-calibrated panel and published values for 88 countries. When I recomputed 86 of them with the same data and code (2026-12-24) the values matched, but the comparison countries were not similar to the countries they stood in for, and of the 32 countries whose results had looked clear, 21 were in Europe, where most of their neighbours fell as well. So I do not read the estimates as policy effects.',
         next: 'I want to study spatiotemporal confounding and spillover in causal designs, how measurement error in satellite proxies (AOD) propagates into estimates, and how to decompose effect heterogeneity by region and season.',
         evidence: [
           { label: 'Causal-inference case', url: '/en/projects/airlens#causal' },
@@ -2369,7 +2369,7 @@ export const research: Record<'ko' | 'en', Research> = {
     methodsHeading: 'Methods, where each one was measured',
     methodsLead: 'Not notebook demos: methods used inside a running system and an industry-linked project. Each row links to a case study or a public artefact.',
     methods: [
-      { method: 'Synthetic difference-in-differences (SDID)', where: 'AirLens · national policy effects', detail: 'Mixed sources removed (single-source panel) · longitude bug fixed · 119 countries re-estimated on a ground-calibrated panel (88 estimable)', evidence: { label: 'CASE', url: '/en/projects/airlens#causal' } },
+      { method: 'Synthetic difference-in-differences (SDID)', where: 'AirLens · country policy estimates', detail: 'Mixed sources removed (single-source panel) · longitude bug fixed · 86 of the 88 countries with published values re-checked, no basis found to read them as policy effects', evidence: { label: 'CASE', url: '/en/projects/airlens#causal' } },
       { method: 'Leave-station-out spatial cross-validation', where: 'AirLens · PM2.5 intervals', detail: '484 stations · 80% interval coverage 93% overall → 14% at 150 µg/m³ or more', evidence: { label: 'CASE', url: '/en/projects/airlens#coverage' } },
       { method: 'Quantile ensemble + geographically weighted regression', where: 'AirLens · PM2.5 nowcast', detail: 'XGBoost · LightGBM quantile blend · GTWR on the median · intervals recalibrated with Mondrian CQR (no retraining)', evidence: { label: 'CASE', url: '/en/projects/airlens' } },
       { method: 'Time-series foundation model + conformal bands', where: 'AirLens · city forecasts', detail: 'TimesFM at 1 · 6 · 24 h · conformal bands', evidence: { label: 'CASE', url: '/en/projects/airlens' } },
