@@ -39,6 +39,7 @@
      - 반려견 사례(방법만 서술, 결과·좌표 금지): `annotatio[n]|canFam[4]|합격 [2]|[2] pass`
      - 옛 Agent 수치·서술: `29[6]|오탐 [0]|false positives? ?[0]|[0] false positive|8/[8]|17 hook[s]|18,00[0]|v0\.2\.[0]|R1–R1[4]|1,95[2]|Gemin[i]|fail-close[d]|fails close[d]`
      - 옛 AirLens 서술: `Sa[a]S|GPT-4[o]|Supabas[e]|PostgreSQ[L]|pgvecto[r]|Edge Functio[n]|RL[S]|RAGA[S]|0\.95[8]|Sentr[y]|PostHo[g]|Promethe[u]s|self-hoste[d]|셀프호스[트]|TF[T]|DINOv[2]|ONN[X]|satellite-base[d]|위성 기[반]|13 M[L]`
+     - 정책 효과를 성과로 쓴 옛 문장(2026-12-24 재점검으로 폐기, 정책의 효과로 읽을 근거 없음): `119개[국]|119 countr[i]es|88 estimabl[e]|추정 가능 8[8]|policy-impact estimat[e]s`
      - 커밋 수: `[0-9][0-9,]* ?(커밋|commits)`
      - 협력사·고객사 이름과 외주 작업 문구: 이 공개 문서에는 옮겨 적지 않는다. 로컬 사실표(`facts-2026-10-25.md`)의 "게시 금지" 목록을 그대로 grep한다.
   3. 2번의 허용 예외는 둘뿐이다: 자격 줄의 6시그마 그린벨트 영문 표기(사실표 금지 목록 검사에서 걸림), 바른자세 프로젝트의 모델 내보내기 형식 서술(`ONN[X]` 걸림). 사실표 행인 "25 of 27 … false positives"는 위 패턴에 걸리지 않는다. 그 밖의 hit는 고친다.

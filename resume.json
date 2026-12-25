@@ -33,7 +33,7 @@
       "highlights": [
         "Build and operate AirLens end to end: problem definition, evaluation design, release decisions and every merge approval are mine, and AI agents write most of the implementation inside those controls",
         "Found that a 0.99 R2 was circular (a satellite feature computed from the target) and fixed it; found 88 of 581 stations serving stale readings and added a record-age filter",
-        "Re-estimated policy effects for 119 countries on a ground-calibrated panel (88 estimable); every PM2.5 estimate carries a p10 to p90 interval and an A to F confidence grade",
+        "Re-checked 86 of my 88 published country estimates of policy effects and found no basis to read them as policy effects; every PM2.5 estimate carries a p10 to p90 interval and an A to F confidence grade",
         "Operate Agent in parallel, a governance harness for AI coding agents (27 hooks across Claude Code, Codex and Antigravity)"
       ]
     },
